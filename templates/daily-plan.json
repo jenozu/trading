@@ -1,0 +1,51 @@
+{
+  "date": "YYYY-MM-DD",
+  "symbol": "NQ1!",
+  "execution_symbol": "MNQ contract",
+  "data_as_of": null,
+  "daily_bias": "Describe structural context, not percentages",
+  "higher_timeframe_context": null,
+  "intraday_context": null,
+  "levels": {
+    "asia_high": null,
+    "asia_low": null,
+    "pm_high": null,
+    "pm_low": null,
+    "pd_high": null,
+    "pd_low": null,
+    "opening_range_high": null,
+    "opening_range_low": null,
+    "vwap": null
+  },
+  "draw_on_liquidity": null,
+  "no_trade_zone": null,
+  "more_likely_scenario": {
+    "direction": null,
+    "entry_zone": null,
+    "stop_loss": null,
+    "tp1": null,
+    "tp2": null,
+    "tp3": null,
+    "tp4": null,
+    "confirmation_criteria": [],
+    "invalidation_criteria": [],
+    "management_rules": [],
+    "partial_exit_quantities": []
+  },
+  "less_likely_scenario": {
+    "direction": null,
+    "entry_zone": null,
+    "stop_loss": null,
+    "tp1": null,
+    "tp2": null,
+    "tp3": null,
+    "tp4": null,
+    "confirmation_criteria": [],
+    "invalidation_criteria": [],
+    "management_rules": [],
+    "partial_exit_quantities": []
+  },
+  "scenario_transition": "Alternative requires independent confirmation",
+  "risk_reminders": [],
+  "scheduled_events": []
+}
