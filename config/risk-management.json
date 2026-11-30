@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "status": "proposed_not_enforced",
+  "version": 2,
+  "status": "user_reports_platform_configured_exact_values_unverified",
   "instrument": "MNQ",
   "max_total_open_contracts": 10,
   "default_contract_range": [
@@ -32,7 +32,41 @@
   "require_protective_brackets": true,
   "enable_supported_risk_lock": true,
   "order_confirmations": true,
-  "trading_hotkeys": false,
+  "trading_hotkeys": true,
   "allow_mid_session_limit_increase": false,
-  "allow_revenge_size_increase": false
+  "allow_revenge_size_increase": false,
+  "preferred_entry_contracts": 5,
+  "preferred_max_setup_risk_usd": 500,
+  "trading_window_et": {
+    "start": "09:25",
+    "end": "11:00",
+    "preferred_end": "10:00"
+  },
+  "preferred_hotkeys": {
+    "B": "market buy",
+    "S": "market sell"
+  },
+  "bracket_presets_ticks": [
+    {
+      "name": "Partial",
+      "sl": 80,
+      "tp": 80
+    },
+    {
+      "name": "Standard",
+      "sl": 80,
+      "tp": 160
+    },
+    {
+      "name": "Runner",
+      "sl": 80,
+      "tp": 200
+    }
+  ],
+  "temporary_conservative_recommendation": {
+    "max_contracts": 2,
+    "daily_loss_usd": 200,
+    "daily_profit_usd": 300,
+    "accepted": false
+  }
 }
