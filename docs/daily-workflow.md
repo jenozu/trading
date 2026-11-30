@@ -21,3 +21,6 @@ Example only: 5 MNQ long at 26300, stop 26280; exit 2 at 26320, 1 at 26350, 1 at
 ## After session
 Export trade CSV; group overlapping entries by setup, distinguish platform trade count from independent setup count. Record planned vs actual entry, stop, exits, MFE/MAE where chart data exists, fees, net P&L, peak giveback, cooldown and violations. Track premature exit/reentry, position cap, and scenario validity separately from outcomes. Missing data must be flagged, not guessed. Score discipline independent of P&L; aim for 10 compliant sessions. No unverified scenario win rate.
 
+
+## Session window (user preference)
+09:25–11:00 America/Toronto; primary focus before 10:00. Pre-open entries require confirmation; no forced trades. End early if no setup; be flat before lockout. Two-entry scaling is preferred over flattening and chasing; verify brackets in practice.
