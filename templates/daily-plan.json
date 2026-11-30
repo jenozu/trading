@@ -18,10 +18,16 @@
     "vwap": null
   },
   "draw_on_liquidity": null,
-  "no_trade_zone": null,
+  "no_trade_zone": {
+    "low": null,
+    "high": null
+  },
   "more_likely_scenario": {
     "direction": null,
-    "entry_zone": null,
+    "entry_zone": {
+      "low": null,
+      "high": null
+    },
     "stop_loss": null,
     "tp1": null,
     "tp2": null,
@@ -30,11 +36,15 @@
     "confirmation_criteria": [],
     "invalidation_criteria": [],
     "management_rules": [],
-    "partial_exit_quantities": []
+    "partial_exit_quantities": [],
+    "confirmation_levels": []
   },
   "less_likely_scenario": {
     "direction": null,
-    "entry_zone": null,
+    "entry_zone": {
+      "low": null,
+      "high": null
+    },
     "stop_loss": null,
     "tp1": null,
     "tp2": null,
@@ -43,9 +53,11 @@
     "confirmation_criteria": [],
     "invalidation_criteria": [],
     "management_rules": [],
-    "partial_exit_quantities": []
+    "partial_exit_quantities": [],
+    "confirmation_levels": []
   },
   "scenario_transition": "Alternative requires independent confirmation",
   "risk_reminders": [],
-  "scheduled_events": []
+  "scheduled_events": [],
+  "extra_levels": []
 }
