@@ -12,3 +12,6 @@ Companion tool first; platform remains authoritative for risk and execution.
 
 Future API synchronization requires verification of access, platform terms, permissions, account identification, event latency and reconciliation. No automated order routing in MVP. Test in simulation before any live use. Never store account secrets or personal trade records in public repo.
 
+
+## Implementation status
+Risk setup reported complete by user; exact values and OCO behavior unverified. Phases 4–5 initial standalone MVP implemented in index.html: JSON import, Pine generator, scenario cards, risk calculator, checklist. TradingView compilation and user acceptance testing pending. Telegram, persistence, journal and direct integration remain future work.
